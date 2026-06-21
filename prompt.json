@@ -1,0 +1,7 @@
+{
+  "show_git": true,
+  "show_exit": true,
+  "exit_only_on_error": true,
+  "prompt_char": "$",
+  "git_dirty_marker": "*"
+}
