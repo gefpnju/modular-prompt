@@ -42,6 +42,7 @@ assert_empty() {
 # Config loader reads prompt.json.
 assert_equal "true" "$(_sp_config_get show_git false)" "config reads boolean"
 assert_equal '$' "$(_sp_config_get prompt_char '#')" "config reads prompt character"
+assert_equal "fallback" "$(_sp_config_get missing_key fallback)" "config uses fallback for missing key"
 
 # Exit segment hides success and shows failure by default.
 assert_empty "$(_sp_exit_segment 0 true)" "exit segment hides zero"
